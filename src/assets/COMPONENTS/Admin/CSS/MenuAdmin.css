@@ -1,0 +1,160 @@
+.admin-container {
+  display: flex;
+  height: 100vh;
+  font-family: "Arial", sans-serif;
+}
+
+.admin-header-bar {
+  width: 100%;
+  height: 60px;
+  background-color: #0a1d2f;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+.header-left h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: 14px;
+}
+
+.user-name {
+  font-weight: bold;
+}
+
+.user-email {
+  opacity: 0.8;
+}
+
+.admin-sidebar {
+  width: 250px;
+  background-color: #001529;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 80px 10px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+}
+
+.sidebar-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.sidebar-logo {
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+.sidebar-header h2 {
+  color: white;
+  font-size: 18px;
+  text-align: center;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 16px;
+  width: 100%;
+  justify-content: flex-start;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: all 0.2s;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.menu-btn:hover {
+  background-color: #1890ff;
+  color: white;
+}
+
+.menu-icon {
+  font-size: 18px;
+}
+
+.logout-btn {
+  margin-top: auto;
+  color: #ff4d4f;
+}
+
+.logout-btn:hover {
+  background-color: #ff4d4f;
+  color: white;
+}
+
+.admin-content {
+  flex: 1;
+  margin-left: 250px;
+  padding: 80px 30px 30px;
+  background-color: #f0f2f5;
+  display: block;
+  overflow-y: auto;
+}
+
+.welcome-text {
+  text-align: center;
+  font-size: 28px;
+  color: #1890ff;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .admin-sidebar {
+    width: 60px;
+    padding: 80px 5px 20px;
+  }
+
+  .sidebar-header h2 {
+    display: none;
+  }
+
+  .sidebar-logo {
+    width: 40px;
+  }
+
+  .menu-btn {
+    justify-content: center;
+    padding: 10px;
+  }
+
+  .menu-btn span {
+    display: none;
+  }
+
+  .admin-content {
+    margin-left: 60px;
+    padding: 80px 15px 15px;
+  }
+}

@@ -1,0 +1,140 @@
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* COLORES */
+:root {
+  --verde-diario: #007a53;
+  --verde-hover: #006646;
+  --texto-negro: #000;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* empuja el dropdown a la derecha */
+.user {
+  margin-left: auto;
+}
+
+/* ===== BARRA SUPERIOR ===== */
+.top-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 16px;
+  font-size: 14px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.top-bar p {
+  font-weight: 500;
+}
+
+.top-bar input {
+  border: none;
+  border-bottom: 1px solid #ccc;
+  outline: none;
+  padding: 4px 6px;
+}
+
+/* ===== HEADER PRINCIPAL ===== */
+.main-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+}
+
+.main-header img {
+  height: 48px;
+}
+
+/* ===== MENÚ PRINCIPAL ===== */
+.main-menu {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  padding: 10px 0;
+}
+
+.main-menu button {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--texto-negro);
+}
+
+.main-menu button:hover {
+  color: var(--verde-diario);
+}
+
+/* ===== SUBMENÚ VERDE ===== */
+.sub-menu {
+  background-color: var(--verde-diario);
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  padding: 10px 0;
+}
+
+.sub-menu button {
+  color: #fff;
+  font-weight: 500;
+}
+
+.sub-menu button:hover {
+  background-color: var(--verde-hover);
+  color: #fff;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  padding: 6px 16px;
+  font-size: 14px;
+}
+
+/* empuja el buscador al final */
+.search-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* input pequeño */
+.search-right input {
+  width: 120px;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  outline: none;
+  font-size: 13px;
+  padding: 2px 4px;
+}
+
+.search-icon {
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* BOTÓN */
+.account-btn {
+  border: 1px solid #007a3d;
+  color: #007a3d;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 2px 10px;
+  height: 28px;
+}
+
+.account-btn:hover {
+  background-color: #007a3d !important;
+  color: #fff !important;
+  border-color: #007a3d;
+}

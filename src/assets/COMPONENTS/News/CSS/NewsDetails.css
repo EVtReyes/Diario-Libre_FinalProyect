@@ -1,0 +1,90 @@
+/* ===== Página ===== */
+.news-form-page {
+  background-color: #f4f6f8;
+  min-height: calc(100vh - 140px);
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* ===== Card principal ===== */
+.news-form-card {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  border: none;
+}
+
+/* ===== Título ===== */
+.news-form-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0b5e3c; /* Verde Diario Libre */
+  margin-bottom: 24px;
+  border-left: 6px solid #28a745;
+  padding-left: 12px;
+}
+
+/* ===== Labels ===== */
+.ant-form-item-label > label {
+  font-weight: 600;
+  color: #333;
+}
+
+/* ===== Inputs ===== */
+.ant-input,
+.ant-input-textarea,
+.ant-select-selector {
+  border-radius: 6px !important;
+  padding: 10px !important;
+}
+
+.ant-input:focus,
+.ant-input-textarea:focus,
+.ant-select-focused .ant-select-selector {
+  border-color: #28a745 !important;
+  box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.15) !important;
+}
+
+/* ===== TextArea ===== */
+.ant-input-textarea textarea {
+  resize: vertical;
+}
+
+/* ===== Acciones ===== */
+.news-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+/* ===== Botón principal ===== */
+.news-form-actions .ant-btn-primary {
+  background-color: #28a745;
+  border-color: #28a745;
+  font-weight: 600;
+}
+
+.news-form-actions .ant-btn-primary:hover {
+  background-color: #218838;
+  border-color: #218838;
+}
+
+/* ===== Botón cancelar ===== */
+.news-form-actions .ant-btn-dangerous {
+  font-weight: 600;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .news-form-card {
+    padding: 10px;
+  }
+
+  .news-form-title {
+    font-size: 22px;
+  }
+}

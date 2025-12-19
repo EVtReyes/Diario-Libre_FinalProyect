@@ -1,0 +1,71 @@
+/* Contenedor principal */
+.contenido {
+  padding: 20px;
+  background-color: #f4f4f4;
+}
+
+/* Tabla estilo Diario Libre */
+.contenido .ant-table {
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Encabezados */
+.contenido .ant-table-thead > tr > th {
+  background-color: #28a745; /* Rojo tipo Diario Libre */
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+  padding: 12px;
+}
+
+/* Celdas */
+.contenido .ant-table-cell {
+  text-align: justify; /* Justificado */
+  padding: 12px;
+  word-wrap: break-word;
+  word-break: break-word;
+  vertical-align: top;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Alternar colores de filas */
+.contenido .ant-table-tbody > tr:nth-child(odd) {
+  background-color: #fafafa;
+}
+.contenido .ant-table-tbody > tr:nth-child(even) {
+  background-color: #ffffff;
+}
+
+/* Hover en filas */
+.contenido .ant-table-tbody > tr:hover {
+  background-color: #c9c4c4;
+}
+
+/* Imágenes */
+.contenido .ant-table-cell img {
+  display: block;
+  max-width: 120px;
+  max-height: 100px;
+  width: auto;
+  height: auto;
+  margin: auto;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+/* Texto largo dentro de celdas */
+.contenido .ant-table-cell p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Paginación estilo limpio */
+.contenido .ant-pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}

@@ -1,0 +1,88 @@
+/* GRID GENERAL */
+.content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  padding: 32px;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* CARD */
+.dl-card {
+  font-family: "Georgia", "Times New Roman", serif;
+  background: #fff;
+  cursor: pointer;
+}
+
+/* Categoría */
+.dl-category {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #6b7280;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+/* Título */
+.dl-title {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 16px;
+  color: #000;
+}
+
+/* Imagen */
+.dl-image-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.dl-image-wrapper img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Play icon */
+.dl-play {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: #fff;
+  color: #000;
+  font-size: 16px;
+  padding: 6px 10px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+/* Footer */
+.dl-footer {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #374151;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dl-arrow {
+  color: red;
+  font-size: 12px;
+}

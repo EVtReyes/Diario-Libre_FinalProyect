@@ -1,0 +1,32 @@
+.reporter-container {
+  max-width: 1400px;
+  margin: auto;
+  padding: 24px;
+  background-color: #f8f9fa;
+}
+
+.reporter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.reporter-table {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.news-image {
+  width: 100px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}

@@ -1,0 +1,67 @@
+/* CONTENEDOR */
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+/* ITEM BASE */
+.pagination .ant-pagination-item {
+  border-radius: 4px;
+  border: 1px solid #d9d9d9;
+  font-family: "Georgia", serif;
+  font-size: 14px;
+}
+
+.search-right {
+  display: flex;
+  justify-content: center; /* centra horizontal */
+  align-items: center; /* centra vertical */
+  gap: 8px;
+  margin: 20px 0;
+}
+/* TEXTO */
+.pagination .ant-pagination-item a {
+  color: #000;
+}
+
+/* HOVER */
+.pagination .ant-pagination-item:hover {
+  border-color: #0b6b3a;
+}
+
+.pagination .ant-pagination-item:hover a {
+  color: #0b6b3a;
+}
+
+/* ACTIVO (VERDE DIARIO LIBRE) */
+.pagination .ant-pagination-item-active {
+  background-color: #0b6b3a;
+  border-color: #0b6b3a;
+}
+
+.pagination .ant-pagination-item-active a {
+  color: #fff;
+  font-weight: bold;
+}
+
+/* FLECHAS */
+.pagination .ant-pagination-prev,
+.pagination .ant-pagination-next {
+  border-radius: 4px;
+}
+
+.pagination .ant-pagination-prev button,
+.pagination .ant-pagination-next button {
+  color: #0b6b3a;
+}
+
+.pagination .ant-pagination-prev:hover button,
+.pagination .ant-pagination-next:hover button {
+  color: #064d2a;
+}
+
+/* DESHABILITADO */
+.pagination .ant-pagination-disabled button {
+  color: #bfbfbf;
+}
